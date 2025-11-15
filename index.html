@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G9 Conditionals Interactive Exam</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Apply Times New Roman to the entire page */
+        body {
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        /* A vivid gradient header */
+        .vivid-header {
+            background: linear-gradient(to right, #007991, #78ffd6); /* Teal/Green Gradient */
+        }
+
+        /* Custom styles for interactive elements */
+        .question-card {
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            margin-bottom: 20px;
+            padding: 24px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .mcq-label {
+            display: block;
+            padding: 12px;
+            border-radius: 6px;
+            border: 1px solid #cbd5e1;
+            margin-bottom: 8px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        /* Style for when the radio button is checked */
+        input[type="radio"]:checked + .mcq-label,
+        input[type="radio"]:checked + label { /* Updated selector */
+            background-color: #f0fdfa; /* Light teal */
+            border-color: #0d9488; /* Teal */
+            box-shadow: 0 0 0 2px rgba(20, 184, 166, 0.2);
+            font-weight: bold; /* Added for better visibility */
+        }
+
+        .hint {
+            font-size: 0.9rem;
+            color: #4a5568;
+            font-style: italic;
+            margin-top: 12px;
+            border-top: 1px dashed #e2e8f0;
+            padding-top: 8px;
+        }
+
+        .download-btn {
+            background: linear-gradient(to right, #0d9488, #0f766e); /* Teal Gradient */
+            color: white;
+            font-weight: bold;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .download-btn:hover {
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Vivid Header -->
+    <header class="vivid-header text-white p-6 shadow-md mb-8">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl font-bold">G9 English Grammar: Interactive Exam</h1>
+            <p class="text-xl mt-1">Unit 4: Conditionals</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto p-4">
+
+        <form id="examForm">
+
+            <!-- Paper 1: MCQs -->
+            <section id="mcq-paper" class="mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4 pb-2 border-b-2 border-teal-600">
+                    Paper 1: Multiple Choice (25 Questions)
+                </h2>
+
+                <h3 class="text-2xl font-bold text-gray-700 mb-4">Part 1: Factual Knowledge (10 Questions)</h3>
+
+                <!-- Question 1 -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">1. According to the lesson guide, which conditional is used to articulate "immutable, logic-based relationships that are perpetually true," such as scientific facts?</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq1" value="A" id="mcq1A" class="sr-only">
+                        <label for="mcq1A" class="mcq-label">
+                            A. First Conditional
+                        </label>
+                        <input type="radio" name="mcq1" value="B" id="mcq1B" class="sr-only">
+                        <label for="mcq1B" class="mcq-label">
+                            B. Second Conditional
+                        </label>
+                        <input type="radio" name="mcq1" value="C" id="mcq1C" class="sr-only">
+                        <label for="mcq1C" class="mcq-label">
+                            C. Zero Conditional
+                        </label>
+                        <input type="radio" name="mcq1" value="D" id="mcq1D" class="sr-only">
+                        <label for="mcq1D" class="mcq-label">
+                            D. Third Conditional
+                        </label>
+                    </div>
+                    <p class="hint">Hint: Think about the conditional we use for rules that are 100% true, like in science.</p>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">2. Which conditional is used to discuss "real or possible future situations" and connect a "likely condition to its probable future outcome"?</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq2" value="A" id="mcq2A" class="sr-only">
+                        <label for="mcq2A" class="mcq-label">
+                            A. First Conditional
+                        </label>
+                        <input type="radio" name="mcq2" value="B" id="mcq2B" class="sr-only">
+                        <label for="mcq2B" class="mcq-label">
+                            B. Second Conditional
+                        </label>
+                        <input type="radio" name="mcq2" value="C" id="mcq2C" class="sr-only">
+                        <label for="mcq2C" class="mcq-label">
+                            C. Zero Conditional
+                        </label>
+                        <input type="radio" name="mcq2" value="D" id="mcq2D" class="sr-only">
+                        <label for="mcq2D" class="mcq-label">
+                            D. Third Conditional
+                        </label>
+                    </div>
+                    <p class="hint">Hint: Which conditional do you use to make plans for tomorrow?</p>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">3. The Second Conditional is used to explore scenarios that are...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq3" value="A" id="mcq3A" class="sr-only">
+                        <label for="mcq3A" class="mcq-label">
+                            A. Real and possible in the future.
+                        </label>
+                        <input type="radio" name="mcq3" value="B" id="mcq3B" class="sr-only">
+                        <label for="mcq3B" class="mcq-label">
+                            B. Impossible or highly unlikely in the present or future.
+                        </label>
+                        <input type="radio" name="mcq3" value="C" id="mcq3C" class="sr-only">
+                        <label for="mcq3C" class="mcq-label">
+                            C. Impossible and in the past.
+                        </label>
+                        <input type="radio" name="mcq3" value="D" id="mcq3D" class="sr-only">
+                        <label for="mcq3D" class="mcq-label">
+                            D. Always true, like a habit.
+                        </label>
+                    </div>
+                    <p class="hint">Hint: This is the "daydreaming" or "wishing" conditional.</p>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">4. The Third Conditional is used to express...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq4" value="A" id="mcq4A" class="sr-only">
+                        <label for="mcq4A" class="mcq-label">
+                            A. A real possibility in the past.
+                        </label>
+                        <input type="radio" name="mcq4" value="B" id="mcq4B" class="sr-only">
+                        <label for="mcq4B" class="mcq-label">
+                            B. Advice for the present.
+                        </label>
+                        <input type="radio" name="mcq4" value="C" id="mcq4C" class="sr-only">
+                        <label for="mcq4C" class="mcq-label">
+                            C. A general scientific fact.
+                        </label>
+                        <input type="radio" name="mcq4" value="D" id="mcq4D" class="sr-only">
+                        <label for="mcq4D" class="mcq-label">
+                            D. An unreal situation in the past and its impossible past consequence.
+                        </label>
+                    </div>
+                    <p class="hint">Hint: This conditional is often used to talk about "regret."</p>
+                </div>
+
+                <!-- Question 5 -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">5. What is the main function of the Mixed Type 1 (Past &rarr; Present) conditional?</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq5" value="A" id="mcq5A" class="sr-only">
+                        <label for="mcq5A" class="mcq-label">
+                            A. To link a real past event to a real present result.
+                        </label>
+                        <input type="radio" name="mcq5" value="B" id="mcq5B" class="sr-only">
+                        <label for="mcq5B" class="mcq-label">
+                            B. To link an unreal past event to a hypothetical present consequence.
+                        </label>
+                        <input type="radio" name="mcq5" value="C" id="mcq5C" class="sr-only">
+                        <label for="mcq5C" class="mcq-label">
+                            C. To link an unreal present state to an unreal past result.
+                        </label>
+                        <input type="radio" name="mcq5" value="D" id="mcq5D" class="sr-only">
+                        <label for="mcq5D" class="mcq-label">
+                            D. To give advice about the past.
+                        </label>
+                    </div>
+                    <p class="hint">Hint: Look at the timeline: it starts in the *past* and the result is in the *present*.</p>
+                </div>
+
+                <!-- Question 6 -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">6. What is the standard structure of the Second Conditional?</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq6" value="A" id="mcq6A" class="sr-only">
+                        <label for="mcq6A" class="mcq-label">
+                            A. If + Present Simple, ... will + infinitive
+                        </label>
+                        <input type="radio" name="mcq6" value="B" id="mcq6B" class="sr-only">
+                        <label for="mcq6B" class="mcq-label">
+                            B. If + Past Simple, ... would + infinitive
+                        </label>
+                        <input type="radio" name="mcq6" value="C" id="mcq6C" class="sr-only">
+                        <label for="mcq6C" class="mcq-label">
+                            C. If + Past Perfect, ... would have + past participle
+                        </label>
+                        <input type="radio" name="mcq6" value="D" id="mcq6D" class="sr-only">
+                        <label for="mcq6D" class="mcq-label">
+                            D. If + Present Simple, ... Present Simple
+                        </label>
+                    </div>
+                    <p class="hint">Hint: This structure uses a "past" tense to talk about an "unreal present."</p>
+                </div>
+
+                <!-- Question 7 -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">7. What is the standard structure of the Third Conditional?</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq7" value="A" id="mcq7A" class="sr-only">
+                        <label for="mcq7A" class="mcq-label">
+                            A. If + Present Simple, ... will + infinitive
+                        </label>
+                        <input type="radio" name="mcq7" value="B" id="mcq7B" class="sr-only">
+                        <label for="mcq7B" class="mcq-label">
+                            B. If + Past Simple, ... would + infinitive
+                        </label>
+                        <input type="radio" name="mcq7" value="C" id="mcq7C" class="sr-only">
+                        <label for="mcq7C" class="mcq-label">
+                            C. If + Past Perfect, ... would have + past participle
+                        </label>
+                        <input type="radio" name="mcq7" value="D" id="mcq7D" class="sr-only">
+                        <label for="mcq7D" class="mcq-label">
+                            D. If + Past Perfect, ... would + infinitive
+                        </label>
+                    </div>
+                    <p class="hint">Hint: This conditional uses the *most* complex verb forms to talk about the impossible past.</p>
+                </div>
+
+                <!-- Question 8 -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">8. According to the "Mastering the 'What Ifs'" guide, which phrase can be used to add "a layer of emotional weight" and deep regret, similar to the Third Conditional?</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq8" value="A" id="mcq8A" class="sr-only">
+                        <label for="mcq8A" class="mcq-label">
+                            A. "As long as..."
+                        </label>
+                        <input type="radio" name="mcq8" value="B" id="mcq8B" class="sr-only">
+                        <label for="mcq8B" class="mcq-label">
+                            B. "In case..."
+                        </label>
+                        <input type="radio" name="mcq8" value="C" id="mcq8C" class="sr-only">
+                        <label for="mcq8C" class="mcq-label">
+                            C. "If only..."
+                        </label>
+                        <input type="radio" name="mcq8" value="D" id="mcq8D" class="sr-only">
+                        <label for="mcq8D" class="mcq-label">
+                            D. "As soon as..."
+                        </label>
+                    </div>
+                    <p class="hint">Hint: This phrase is a stronger way of saying "I wish..." about a past event.</p>
+                </div>
+
+                <!-- Question 9 -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">9. The structure "If + Past Simple, ... would have + past participle" belongs to which conditional type?</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq9" value="A" id="mcq9A" class="sr-only">
+                        <label for="mcq9A" class="mcq-label">
+                            A. Third Conditional
+                        </label>
+                        <input type="radio" name="mcq9" value="B" id="mcq9B" class="sr-only">
+                        <label for="mcq9B" class="mcq-label">
+                            B. Second Conditional
+                        </label>
+                        <input type="radio" name="mcq9" value="C" id="mcq9C" class="sr-only">
+                        <label for="mcq9C" class="mcq-label">
+                            C. Mixed Type 1 (Past &rarr; Present)
+                        </label>
+                        <input type="radio" name="mcq9" value="D" id="mcq9D" class="sr-only">
+                        <label for="mcq9D" class="mcq-label">
+                            D. Mixed Type 2 (Present &rarr; Past)
+                        </label>
+                    </div>
+                    <p class="hint">Hint: The condition is about an "unreal present" (Past Simple) and the result is about an "impossible past" (would have + pp).</p>
+                </div>
+
+                <!-- Question 10 -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">10. In the First Conditional, what is the function of using the conjunction "unless"?</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq10" value="A" id="mcq10A" class="sr-only">
+                        <label for="mcq10A" class="mcq-label">
+                            A. To express a precautionary condition.
+                        </label>
+                        <input type="radio" name="mcq10" value="B" id="mcq10B" class="sr-only">
+                        <label for="mcq10B" class="mcq-label">
+                            B. To express a temporal (time-based) condition.
+                        </label>
+                        <input type="radio" name="mcq10" value="C" id="mcq10C" class="sr-only">
+                        <label for="mcq10C" class="mcq-label">
+                            C. To express a negative condition (meaning "if not").
+                        </label>
+                        <input type="radio" name="mcq10" value="D" id="mcq10D" class="sr-only">
+                        <label for="mcq10D" class="mcq-label">
+                            D. To express a restrictive condition (meaning "only if").
+                        </label>
+                    </div>
+                    <p class="hint">Hint: "I won't go *unless* you come" means "I won't go *if you don't* come."</p>
+                </div>
+
+                <h3 class="text-2xl font-bold text-gray-700 mt-10 mb-4">Part 2: Analytical Skills (15 Questions)</h3>
+
+                <!-- Question 11 (NEW) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">11. [Logical Analysis] A student says, "If I won the lottery, I will buy a car." This sentence is grammatically incorrect. Why?</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq11" value="A" id="mcq11A" class="sr-only">
+                        <label for="mcq11A" class="mcq-label">
+                            A. The `if` clause should be Past Perfect.
+                        </label>
+                        <input type="radio" name="mcq11" value="B" id="mcq11B" class="sr-only">
+                        <label for="mcq11B" class="mcq-label">
+                            B. The main clause should use `would + infinitive`.
+                        </label>
+                        <input type="radio" name="mcq11" value="C" id="mcq11C" class="sr-only">
+                        <label for="mcq11C" class="mcq-label">
+                            C. The `if` clause should be Present Simple.
+                        </label>
+                        <input type="radio" name="mcq11" value="D" id="mcq11D" class="sr-only">
+                        <label for="mcq11D" class="mcq-label">
+                            D. The main clause should use `Present Simple`.
+                        </label>
+                    </div>
+                    <p class="hint">Hint: This is a Second Conditional (unlikely future). Check the formula for the *result* clause.</p>
+                </div>
+
+                <!-- Question 12 (NEW) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">12. [Scenario] Fact: "I am sick right now because I walked in the rain yesterday." Which single sentence *correctly* expresses this?</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq12" value="A" id="mcq12A" class="sr-only">
+                        <label for="mcq12A" class="mcq-label">
+                            A. If I walk in the rain, I am sick.
+                        </label>
+                        <input type="radio" name="mcq12" value="B" id="mcq12B" class="sr-only">
+                        <label for="mcq12B" class="mcq-label">
+                            B. If I didn't walk in the rain, I wouldn't have been sick.
+                        </label>
+                        <input type="radio" name="mcq12" value="C" id="mcq12C" class="sr-only">
+                        <label for="mcq12C" class="mcq-label">
+                            C. If I hadn't walked in the rain, I wouldn't be sick now.
+                        </label>
+                        <input type="radio" name="mcq12" value="D" id="mcq12D" class="sr-only">
+                        <label for="mcq12D" class="mcq-label">
+                            D. If I hadn't walked in the rain, I wouldn't have been sick.
+                        </label>
+                    </div>
+                    <p class="hint">Hint: This is a Mixed Type 1 (Past action &rarr; Present result).</p>
+                </div>
+
+                <!-- Question 13 (NEW) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">13. [Scenario] Fact: "I don't speak Japanese (general fact), so I didn't get the job in Tokyo last year." Which single sentence *correctly* expresses this?</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq13" value="A" id="mcq13A" class="sr-only">
+                        <label for="mcq13A" class="mcq-label">
+                            A. If I spoke Japanese, I would have gotten the job.
+                        </label>
+                        <input type="radio" name="mcq13" value="B" id="mcq13B" class="sr-only">
+                        <label for="mcq13B" class="mcq-label">
+                            B. If I had spoken Japanese, I would have gotten the job.
+                        </label>
+                        <input type="radio" name="mcq13" value="C" id="mcq13C" class="sr-only">
+                        <label for="mcq13C" class="mcq-label">
+                            C. If I spoke Japanese, I would get the job.
+                        </label>
+                        <input type="radio" name="mcq13" value="D" id="mcq13D" class="sr-only">
+                        <label for="mcq13D" class="mcq-label">
+                            D. If I had spoken Japanese, I would get the job.
+                        </label>
+                    </div>
+                    <p class="hint">Hint: This is a Mixed Type 2 (Present state &rarr; Past result).</p>
+                </div>
+
+                <!-- Question 14 (NEW) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">14. [Meaning Interpretation] What is the *implied reality* behind this sentence: "If she had saved her money, she would have bought a new phone."?</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq14" value="A" id="mcq14A" class="sr-only">
+                        <label for="mcq14A" class="mcq-label">
+                            A. She saved her money and bought a new phone.
+                        </label>
+                        <input type="radio" name="mcq14" value="B" id="mcq14B" class="sr-only">
+                        <label for="mcq14B" class="mcq-label">
+                            B. She didn't save her money, so she didn't buy a new phone.
+                        </label>
+                        <input type="radio" name="mcq14" value="C" id="mcq14C" class="sr-only">
+                        <label for="mcq14C" class="mcq-label">
+                            C. She saved her money, but she didn't buy a new phone.
+                        </label>
+                        <input type="radio" name="mcq14" value="D" id="mcq14D" class="sr-only">
+                        <label for="mcq14D" class="mcq-label">
+                            D. She didn't save her money, but she bought a new phone anyway.
+                        </label>
+                    </div>
+                    <p class="hint">Hint: The Third Conditional describes the *opposite* of what really happened.</p>
+                </div>
+
+                <!-- Question 15 (NEW) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">15. [Logical Conjunction] Which sentence using "unless" has the *same meaning* as: "If you do not hurry, you will miss the train."</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq15" value="A" id="mcq15A" class="sr-only">
+                        <label for="mcq15A" class="mcq-label">
+                            A. Unless you hurry, you will miss the train.
+                        </label>
+                        <input type="radio" name="mcq15" value="B" id="mcq15B" class="sr-only">
+                        <label for="mcq15B" class="mcq-label">
+                            B. Unless you miss the train, you will hurry.
+                        </label>
+                        <input type="radio" name="mcq15" value="C" id="mcq15C" class="sr-only">
+                        <label for="mcq15C" class="mcq-label">
+                            C. Unless you hurry, you will not miss the train.
+                        </label>
+                        <input type="radio" name="mcq15" value="D" id="mcq15D" class="sr-only">
+                        <label for="mcq15D" class="mcq-label">
+                            D. Unless you don't hurry, you will miss the train.
+                        </label>
+                    </div>
+                    <p class="hint">Hint: "Unless" is a direct replacement for "if... not".</p>
+                </div>
+                
+                <!-- Question 16 (Original 16) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">16. [Scenario] A weather forecast gives a 90% chance of rain. A student says, "If it rains, I'll bring an umbrella." Why is the First Conditional used here?</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq16" value="A" id="mcq16A" class="sr-only">
+                        <label for="mcq16A" class="mcq-label">
+                            A. Because the situation is a scientific fact.
+                        </label>
+                        <input type="radio" name="mcq16" value="B" id="mcq16B" class="sr-only">
+                        <label for="mcq16B" class="mcq-label">
+                            B. Because the student is expressing a regret about the past.
+                        </label>
+                        <input type="radio" name="mcq16" value="C" id="mcq16C" class="sr-only">
+                        <label for="mcq16C" class="mcq-label">
+                            C. Because the situation is a real possibility for the future.
+                        </label>
+                        <input type="radio" name="mcq16" value="D" id="mcq16D" class="sr-only">
+                        <label for="mcq16D" class="mcq-label">
+                            D. Because the situation is an impossible daydream.
+                        </label>
+                    </div>
+                    <p class="hint">Hint: Is a 90% chance of rain a "real possibility" or an "unlikely" scenario?</p>
+                </div>
+
+                <!-- Question 17 (Original 17) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">17. [Scenario] A student is daydreaming about being a superhero (a 0% possibility). Which sentence is grammatically correct for this scenario?</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq17" value="A" id="mcq17A" class="sr-only">
+                        <label for="mcq17A" class="mcq-label">
+                            A. "If I am a superhero, I will fly."
+                        </label>
+                        <input type="radio" name="mcq17" value="B" id="mcq17B" class="sr-only">
+                        <label for="mcq17B" class="mcq-label">
+                            B. "If I were a superhero, I would fly."
+                        </label>
+                        <input type="radio" name="mcq17" value="C" id="mcq17C" class="sr-only">
+                        <label for="mcq17C" class="mcq-label">
+                            C. "If I had been a superhero, I would have flown."
+                        </label>
+                        <input type="radio" name="mcq17" value="D" id="mcq17D" class="sr-only">
+                        <label for="mcq17D" class="mcq-label">
+                            D. "If I am a superhero, I fly."
+                        </label>
+                    </div>
+                    <p class="hint">Hint: Use the "daydreaming" conditional (Second) for impossible present situations.</p>
+                </div>
+
+                <!-- Question 18 (Original 18) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">18. [Scenario] Fact: Pim *forgot* to set her alarm last night. Fact: She *is* late for school *now*. Which sentence correctly links this past cause to its present result?</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq18" value="A" id="mcq18A" class="sr-only">
+                        <label for="mcq18A" class="mcq-label">
+                            A. If Pim had set her alarm, she wouldn't have been late.
+                        </label>
+                        <input type="radio" name="mcq18" value="B" id="mcq18B" class="sr-only">
+                        <label for="mcq18B" class="mcq-label">
+                            B. If Pim set her alarm, she wouldn't be late.
+                        </label>
+                        <input type="radio" name="mcq18" value="C" id="mcq18C" class="sr-only">
+                        <label for="mcq18C" class="mcq-label">
+                            C. If Pim had set her alarm, she wouldn't be late now.
+                        </label>
+                        <input type="radio" name="mcq18" value="D" id="mcq18D" class="sr-only">
+                        <label for="mcq18D" class="mcq-label">
+                            D. If Pim has set her alarm, she won't be late.
+                        </label>
+                    </div>
+                    <p class="hint">Hint: You need a Past Perfect condition (Past) and a `would + verb` result (Present). This is a Mixed Conditional.</p>
+                </div>
+
+                <!-- Question 19 (Original 19) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">19. [Scenario] Fact: Niran *is not* tall (a general present fact). Fact: He *did not join* the basketball team last week (a past event). Which sentence is correct?</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq19" value="A" id="mcq19A" class="sr-only">
+                        <label for="mcq19A" class="mcq-label">
+                            A. If Niran were taller, he would have joined the team.
+                        </label>
+                        <input type="radio" name="mcq19" value="B" id="mcq19B" class="sr-only">
+                        <label for="mcq19B" class="mcq-label">
+                            B. If Niran had been taller, he would have joined the team.
+                        </label>
+                        <input type="radio" name="mcq19" value="C" id="mcq19C" class="sr-only">
+                        <label for="mcq19C" class="mcq-label">
+                            C. If Niran were taller, he would join the team.
+                        </label>
+                        <input type="radio" name="mcq19" value="D" id="mcq19D" class="sr-only">
+                        <label for="mcq19D" class="mcq-label">
+                            D. If Niran is taller, he will join the team.
+                        </label>
+                    </div>
+                    <p class="hint">Hint: You need an unreal *present* condition (Past Simple) and an unreal *past* result (`would have + pp`).</p>
+                </div>
+
+                <!-- Question 20 (Original 20) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">20. [Logic] Which conjunction correctly completes the sentence to mean: "You can borrow my car *only on the condition* that you drive slowly"?</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq20" value="A" id="mcq20A" class="sr-only">
+                        <label for="mcq20A" class="mcq-label">
+                            A. "... *unless* you drive slowly."
+                        </label>
+                        <input type="radio" name="mcq20" value="B" id="mcq20B" class="sr-only">
+                        <label for="mcq20B" class="mcq-label">
+                            B. "... *in case* you drive slowly."
+                        </label>
+                        <input type="radio" name="mcq20" value="C" id="mcq20C" class="sr-only">
+                        <label for="mcq20C" class="mcq-label">
+                            C. "... *as long as* you drive slowly."
+                        </label>
+                        <input type="radio" name="mcq20" value="D" id="mcq20D" class="sr-only">
+                        <label for="mcq20D" class="mcq-label">
+                            D. "... *as soon as* you drive slowly."
+                        </label>
+                    </div>
+                    <p class="hint">Hint: Which conjunction places a strict restriction or condition on an action?</p>
+                </div>
+                
+                <!-- Question 21 (Original 21) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">21. [Gap-fill] "If you heat metal, it _______."</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq21" value="A" id="mcq21A" class="sr-only">
+                        <label for="mcq21A" class="mcq-label">
+                            A. will expand
+                        </label>
+                        <input type="radio" name="mcq21" value="B" id="mcq21B" class="sr-only">
+                        <label for="mcq21B" class="mcq-label">
+                            B. would expand
+                        </label>
+                        <input type="radio" name="mcq21" value="C" id="mcq21C" class="sr-only">
+                        <label for="mcq21C" class="mcq-label">
+                            C. expands
+                        </label>
+                        <input type="radio" name="mcq21" value="D" id="mcq21D" class="sr-only">
+                        <label for="mcq21D" class="mcq-label">
+                            D. expanded
+                        </label>
+                    </div>
+                    <p class="hint">Hint: This is a scientific fact (Zero Conditional). What is the structure for the result clause?</p>
+                </div>
+
+                <!-- Question 22 (Original 22) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">22. [Gap-fill] "We won't go to the beach _______ it stops raining."</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq22" value="A" id="mcq22A" class="sr-only">
+                        <label for="mcq22A" class="mcq-label">
+                            A. as long as
+                        </label>
+                        <input type="radio" name="mcq22" value="B" id="mcq22B" class="sr-only">
+                        <label for="mcq22B" class="mcq-label">
+                            B. in case
+                        </label>
+                        <input type="radio" name="mcq22" value="C" id="mcq22C" class="sr-only">
+                        <label for="mcq22C" class="mcq-label">
+                            C. as soon as
+                        </label>
+                        <input type="radio" name="mcq22" value="D" id="mcq22D" class="sr-only">
+                        <label for="mcq22D" class="mcq-label">
+                            D. unless
+                        </label>
+                    </div>
+                    <p class="hint">Hint: This means "We will go *only if* it stops raining." or "We won't go *if it doesn't* stop."</p>
+                </div>
+
+                <!-- Question 23 (Original 23) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">23. [Gap-fill] "She _______ that job if she had had more experience."</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq23" value="A" id="mcq23A" class="sr-only">
+                        <label for="mcq23A" class="mcq-label">
+                            A. would get
+                        </label>
+                        <input type="radio" name="mcq23" value="B" id="mcq23B" class="sr-only">
+                        <label for="mcq23B" class="mcq-label">
+                            B. will get
+                        </label>
+                        <input type="radio" name="mcq23" value="C" id="mcq23C" class="sr-only">
+                        <label for="mcq23C" class="mcq-label">
+                            C. would have gotten
+                        </label>
+                        <input type="radio" name="mcq23" value="D" id="mcq23D" class="sr-only">
+                        <label for="mcq23D" class="mcq-label">
+                            D. would be getting
+                        </label>
+                    </div>
+                    <p class="hint">Hint: The if-clause is `had had` (Past Perfect). This is a Third Conditional, talking about an impossible past.</p>
+                </div>
+
+                <!-- Question 24 (Original 24) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">24. [Gap-fill] "If I _______ you, I would study for the test."</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq24" value="A" id="mcq24A" class="sr-only">
+                        <label for="mcq24A" class="mcq-label">
+                            A. am
+                        </label>
+                        <input type="radio" name="mcq24" value="B" id="mcq24B" class="sr-only">
+                        <label for="mcq24B" class="mcq-label">
+                            B. were
+                        </label>
+                        <input type="radio" name="mcq24" value="C" id="mcq24C" class="sr-only">
+                        <label for="mcq24C" class="mcq-label">
+                            C. had been
+                        </label>
+                        <input type="radio" name="mcq24" value="D" id="mcq24D" class="sr-only">
+                        <label for="mcq24D" class="mcq-label">
+                            D. will be
+                        </label>
+                    </div>
+                    <p class="hint">Hint: This is the classic structure for giving advice using the Second Conditional.</p>
+                </div>
+
+                <!-- Question 25 (Original 25) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">25. [Gap-fill] "If he _______ so much money last night, he _______ broke right now."</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="mcq25" value="A" id="mcq25A" class="sr-only">
+                        <label for="mcq25A" class="mcq-label">
+                            A. didn't spend / wouldn't be
+                        </label>
+                        <input type="radio" name="mcq25" value="B" id="mcq25B" class="sr-only">
+                        <label for="mcq25B" class="mcq-label">
+                            B. hadn't spent / wouldn't be
+                        </label>
+                        <input type="radio" name="mcq25" value="C" id="mcq25C" class="sr-only">
+                        <label for="mcq25C" class="mcq-label">
+                            C. didn't spend / wouldn't have been
+                        </label>
+                        <input type="radio" name="mcq25" value="D" id="mcq25D" class="sr-only">
+                        <label for="mcq25D" class="mcq-label">
+                            D. hadn't spent / wouldn't have been
+                        </label>
+                    </div>
+                    <p class="hint">Hint: The condition is in the past ("last night") and the result is in the present ("right now"). This is a Mixed Type 1.</p>
+                </div>
+            </section>
+            
+            <!-- Paper 2: Open-Ended -->
+            <section id="open-ended-paper" class="mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4 pb-2 border-b-2 border-teal-600">
+                    Paper 2: Open-Ended (15 Questions)
+                </h2>
+
+                <h3 class="text-2xl font-bold text-gray-700 mb-4">Part 1: Factual Knowledge (6 Questions)</h3>
+                
+                <!-- Question 1 -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">1. What is the main communicative function (the *purpose*) of the Zero Conditional? (Answer in one sentence)</p>
+                    <textarea name="open1" class="w-full h-20 p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500" placeholder="Type your answer here..."></textarea>
+                    <p class="hint">Hint: Think about rules, habits, and science.</p>
+                </div>
+                
+                <!-- Question 2 -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">2. What is the main communicative function (the *purpose*) of the Third Conditional? (Answer in one sentence)</p>
+                    <textarea name="open2" class="w-full h-20 p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500" placeholder="Type your answer here..."></textarea>
+                    <p class="hint">Hint: Think about the past and feeling "sorry" about something.</p>
+                </div>
+                
+                <!-- Question 3 -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">3. What is the name of the conditional structure that follows this formula: `If + Past Simple, ... would + infinitive`? (Answer in one or two words)</p>
+                    <textarea name="open3" class="w-full h-16 p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500" placeholder="Type your answer here..."></textarea>
+                    <p class="hint">Hint: This is the "daydreaming" or "advice" conditional.</p>
+                </div>
+                
+                <!-- Question 4 -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">4. What is the name of the conditional structure that follows this formula: `If + Past Perfect, ... would + infinitive`? (Answer in one or two words)</p>
+                    <textarea name="open4" class="w-full h-16 p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500" placeholder="Type your answer here..."></textarea>
+                    <p class="hint">Hint: The condition is in the past, but the result is in the present. It's a "mix."</p>
+                </div>
+                
+                <!-- Question 5 -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">5. Identify the conditional type in this sentence: "If I was braver, I would have told the truth yesterday." (Answer in one or two words)</p>
+                    <textarea name="open5" class="w-full h-16 p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500" placeholder="Type your answer here..."></textarea>
+                    <p class="hint">Hint: Look at the two timeframes: an "unreal present" state (being brave) and an "unreal past" result (telling the truth).</p>
+                </div>
+                
+                <!-- Question 6 -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">6. Identify the conditional type in this sentence: "We can go to the park as soon as you finish your homework." (Answer in one or two words)</p>
+                    <textarea name="open6" class="w-full h-16 p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500" placeholder="Type your answer here..."></textarea>
+                    <p class="hint">Hint: This is a real plan for the near future. "As soon as" is a conjunction used with this type.</p>
+                </div>
+
+                <h3 class="text-2xl font-bold text-gray-700 mt-10 mb-4">Part 2: Analytical Skills (9 Questions)</h3>
+
+                <!-- Question 7 (NEW) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">7. [Scenario Analysis] Read this sentence: "If I *had known* you were coming, I *would have baked* a cake." What is the *real* situation that happened? (Answer in one sentence)</p>
+                    <textarea name="open7" class="w-full h-20 p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500" placeholder="Type your answer here..."></textarea>
+                    <p class="hint">Hint: The Third Conditional always talks about the *opposite* of the real past.</p>
+                </div>
+                
+                <!-- Question 8 (Original 8) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">8. [Scenario] A scientist is writing a paper about the laws of physics. For example, "when gravity acts on an object, it accelerates." Which conditional type will the scientist use most often? (Answer in one or two words)</p>
+                    <textarea name="open8" class="w-full h-16 p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500" placeholder="Type your answer here..."></textarea>
+                    <p class="hint">Hint: Which conditional is for 100% true facts or laws?</p>
+                </div>
+                
+                <!-- Question 9 (Original 9) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">9. [Scenario] Look at this data:
+                        <ul class="list-disc list-inside ml-4 my-2">
+                            <li>Student A: Studied 8 hours. Score: 95%</li>
+                            <li>Student B: Studied 0 hours. Score: 45%</li>
+                        </ul>
+                    Create one Third Conditional sentence about Student B's score. (Answer in one sentence)
+                    </p>
+                    <textarea name="open9" class="w-full h-20 p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500" placeholder="Type your answer here..."></textarea>
+                    <p class="hint">Hint: Start your sentence with "If Student B had studied..."</p>
+                </div>
+                
+                <!-- Question 10 (Original 10) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">10. [Transformation] Read this factual statement: "I am not a good cook, so I do not work as a chef."
+                    Rewrite this as a Second Conditional sentence to describe an unreal present. (Answer in one sentence)
+                    </p>
+                    <textarea name="open10" class="w-full h-20 p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500" placeholder="Type your answer here..."></textarea>
+                    <p class="hint">Hint: Start with "If I were..." or "If I was..."</p>
+                </div>
+                
+                <!-- Question 11 (Original 11) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">11. [Transformation] Read this factual statement: "We didn't look at the map, so we are lost now."
+                    Rewrite this as a Mixed (Past &rarr; Present) conditional sentence. (Answer in one sentence)
+                    </p>
+                    <textarea name="open11" class="w-full h-20 p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500" placeholder="Type your answer here..."></textarea>
+                    <p class="hint">Hint: The "if" part must be in the Past Perfect, and the "result" part must be in the present (`would be...`).</p>
+                </div>
+                
+                <!-- Question 12 (Original 12) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">12. [Transformation] Read this factual statement: "I am afraid of heights (a permanent fact), so I did not climb the tower (a past event)."
+                    Rewrite this as a Mixed (Present &rarr; Past) conditional sentence. (Answer in one sentence)
+                    </p>
+                    <textarea name="open12" class="w-full h-20 p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500" placeholder="Type your answer here..."></textarea>
+                    <p class="hint">Hint: The "if" part must be in the Past Simple (unreal present), and the "result" part must be in the past (`would have...`).</p>
+                </div>
+                
+                <!-- Question 13 (Original 13) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">13. [Transformation] Read this sentence: "You will pass the test *if you study*."
+                    Rewrite this sentence using the conjunction **"as long as"** without changing the meaning. (Answer in one sentence)
+                    </p>
+                    <textarea name="open13" class="w-full h-20 p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500" placeholder="Type your answer here..."></textarea>
+                    <p class="hint">Hint: "As long as" means "on the condition that."</p>
+                </div>
+                
+                <!-- Question 14 (Original 14) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">14. [Transformation] Read this sentence: "I will call you *if I do not* forget."
+                    Rewrite this sentence using the conjunction **"unless"** without changing the meaning. (Answer in one sentence)
+                    </p>
+                    <textarea name="open14" class="w-full h-20 p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500" placeholder="Type your answer here..."></textarea>
+                    <p class="hint">Hint: "Unless" means "if... not."</p>
+                </div>
+                
+                <!-- Question 15 (Original 15) -->
+                <div class="question-card">
+                    <p class="text-lg font-bold mb-3">15. [Transformation] Read this factual statement: "Dario didn't get the job because he didn't have much experience."
+                    Rewrite this as a Third Conditional sentence. (Answer in one sentence)
+                    </p>
+                    <textarea name="open15" class="w-full h-20 p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500" placeholder="Type your answer here..."></textarea>
+                    <p class="hint">Hint: Start with "If Dario had had..." and describe the *opposite* past result.</p>
+                </div>
+            </section>
+        </form>
+
+        <!-- Download Section -->
+        <section id="download-section" class="text-center p-8 bg-white rounded-lg shadow-lg border-t-4 border-teal-600">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Exam Complete!</h2>
+            <p class="text-lg text-gray-700 mb-6">
+                You have reached the end of the exam. Click the button below to generate and download a `.doc` file containing all your answers. Please email this file to your teacher for grading.
+            </p>
+            <button id="downloadButton" class="download-btn">
+                Generate & Download Answer Sheet
+            </button>
+        </section>
+
+    </main>
+
+    <footer class="text-center p-6 text-gray-500 text-sm mt-8">
+        <p>&copy; 2025 G9 English Grammar Module. Good luck, students!</p>
+    </footer>
+
+    <!-- JavaScript for Download Functionality -->
+    <script>
+        document.getElementById('downloadButton').addEventListener('click', function() {
+            const form = document.getElementById('examForm');
+            
+            // This is the HTML content that will be put inside the Word .doc file
+            // Word can interpret basic HTML, so we format it this way.
+            let content = `<html>
+                <head>
+                    <meta charset="UTF-8">
+                    <style>
+                        body {
+                            font-family: 'Times New Roman', Times, serif;
+                            font-size: 12pt;
+                        }
+                        h1 {
+                            font-size: 18pt;
+                            color: #0d9488;
+                        }
+                        h2 {
+                            font-size: 14pt;
+                            color: #115e59;
+                            border-bottom: 1px solid #ccc;
+                            padding-bottom: 4px;
+                        }
+                        p {
+                            margin-bottom: 10px;
+                        }
+                        b {
+                            color: #333;
+                        }
+                    </style>
+                </head>
+                <body>
+                    <h1>G9 Conditionals - Answer Sheet</h1>
+                    
+                    <h2>Paper 1: Multiple Choice Answers</h2>
+            `;
+
+            // Get all MCQ answers
+            for (let i = 1; i <= 25; i++) {
+                const selected = form.querySelector('input[name="mcq' + i + '"]:checked');
+                const answer = selected ? selected.value : "No Answer";
+                content += `<p><b>Question ${i}:</b> ${answer}</p>`;
+            }
+
+            content += `<h2>Paper 2: Open-Ended Answers</h2>`;
+
+            // Get all Open-Ended answers
+            for (let i = 1; i <= 15; i++) {
+                // Replace newlines with <br> for formatting in Word
+                const text = form.querySelector('textarea[name="open' + i + '"]').value;
+                const answer = text ? text.replace(/\n/g, '<br>') : "No Answer";
+                content += `<p><b>Question ${i}:</b><br>${answer}</p>`;
+            }
+
+            content += `</body></html>`;
+
+            // Create a Blob (Binary Large Object) with the HTML content
+            // The type 'application/msword' tells the browser to treat it as a Word document
+            const blob = new Blob([content], { type: 'application/msword' });
+            
+            // Create a temporary link to trigger the download
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'G9_Conditionals_Answers_Sheet.doc'; // The filename
+            
+            // Trigger the download and then remove the temporary link
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        });
+    </script>
+
+</body>
+</html>
